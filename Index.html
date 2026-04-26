@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SEO META TAGS — Critical for Google ranking
+  ════════════════════════════════════════════════════════════════ -->
+  <title>Harshith Pabbathi | Data Scientist &amp; AI Engineer | London, UK</title>
+  <meta name="description" content="Harshith Pabbathi — Data Scientist, AI Engineer and Business Analyst based in London, UK. MSc Big Data &amp; Data Science at Northumbria University. Specialising in NLP, Machine Learning, Power BI and AWS Cloud." />
+  <meta name="keywords" content="Harshith Pabbathi, Data Scientist London, Business Analyst UK, NLP Engineer, Machine Learning Engineer, AI Engineer London, Big Data, Power BI, Python Data Science, AWS Cloud, Northumbria University, Graduate Data Scientist UK" />
+  <meta name="author" content="Harshith Pabbathi" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://harshithpabbathi.blogspot.com/" />
+
+  <!-- Open Graph (LinkedIn, Facebook, WhatsApp previews) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Harshith Pabbathi | Data Scientist &amp; AI Engineer | London" />
+  <meta property="og:description" content="Data Scientist &amp; AI Engineer based in London. MSc Big Data &amp; Data Science — NLP, Machine Learning, Power BI, AWS. Exploring how data and AI solve real-world business problems." />
+  <meta property="og:url" content="https://harshithpabbathi.blogspot.com/" />
+  <meta property="og:site_name" content="Harshith Pabbathi" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Harshith Pabbathi | Data Scientist &amp; AI Engineer" />
+  <meta name="twitter:description" content="Data Scientist &amp; AI Engineer in London — NLP, ML, Power BI, AWS. Read my blog on data science, AI and career advice." />
+
+  <!-- ═══════════════════════════════════════════════════════════
+       STRUCTURED DATA — Tells Google exactly who you are
+  ════════════════════════════════════════════════════════════════ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Harshith Pabbathi",
+    "jobTitle": "Data Scientist | AI Engineer | Business Analyst",
+    "url": "https://harshithpabbathi.blogspot.com/",
+    "email": "harshithhuk@gmail.com",
+    "telephone": "+447887179183",
+    "address": { "@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Northumbria University", "sameAs": "https://www.northumbria.ac.uk" },
+      { "@type": "CollegeOrUniversity", "name": "Samskruti College of Engineering and Technology" }
+    ],
+    "sameAs": ["https://www.linkedin.com/in/harshith-pabbathi"],
+    "knowsAbout": ["Data Science","Machine Learning","NLP","Python","Power BI","AWS","Business Analysis","Deep Learning","Transformer Models"]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Harshith Pabbathi — Data, AI &amp; Business Insights",
+    "url": "https://harshithpabbathi.blogspot.com/",
+    "description": "Insights on Data Science, Artificial Intelligence, Machine Learning, NLP, Power BI and career advice for the UK tech market.",
+    "author": { "@type": "Person", "name": "Harshith Pabbathi" },
+    "inLanguage": "en-GB"
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=DM+Sans:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet" />
+
+  <style>
+    /* ── Reset &amp; Tokens ──────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:   #0D1B2A;
+      --ink:    #1A2535;
+      --blue:   #1B5EA6;
+      --sky:    #3B82F6;
+      --teal:   #0EA5B0;
+      --gold:   #F59E0B;
+      --cream:  #F8F6F1;
+      --white:  #FFFFFF;
+      --muted:  #6B7280;
+      --border: #E5E7EB;
+      --card:   #FFFFFF;
+      --serif:  'DM Serif Display', Georgia, serif;
+      --sans:   'DM Sans', system-ui, sans-serif;
+      --mono:   'JetBrains Mono', monospace;
+      --radius: 12px;
+      --shadow: 0 4px 24px rgba(13,27,42,0.08);
+      --shadow-hover: 0 8px 40px rgba(13,27,42,0.15);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* ── Nav ─────────────────────────────────────────────────────── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(13,27,42,0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      padding: 0 2rem;
+    }
+
+    .nav-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 60px;
+    }
+
+    .nav-brand {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: 0.01em;
+    }
+
+    .nav-brand span { color: var(--teal); }
+
+    .nav-links {
+      display: flex; gap: 2rem; list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.75);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--teal); }
+
+    /* ── Hero ────────────────────────────────────────────────────── */
+    .hero {
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+      padding: 80px 2rem 90px;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 20% 50%, rgba(27,94,166,0.35) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(14,165,176,0.25) 0%, transparent 50%),
+        radial-gradient(ellipse at 60% 80%, rgba(245,158,11,0.1) 0%, transparent 40%);
+      pointer-events: none;
+    }
+
+    /* Animated dots grid */
+    .hero::after {
+      content: '';
+      position: absolute; inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,0.07) 1px, transparent 1px);
+      background-size: 30px 30px;
+      pointer-events: none;
+    }
+
+    .hero-content { position: relative; z-index: 1; max-width: 800px; margin: 0 auto; }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(14,165,176,0.15);
+      border: 1px solid rgba(14,165,176,0.4);
+      color: var(--teal);
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      padding: 4px 14px;
+      border-radius: 100px;
+      letter-spacing: 0.08em;
+      margin-bottom: 20px;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      animation: fadeUp 0.6s 0.1s ease both;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--teal);
+    }
+
+    .hero-sub {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.65);
+      max-width: 580px;
+      margin: 0 auto 32px;
+      animation: fadeUp 0.6s 0.2s ease both;
+    }
+
+    .hero-pills {
+      display: flex; flex-wrap: wrap; gap: 10px;
+      justify-content: center;
+      margin-bottom: 36px;
+      animation: fadeUp 0.6s 0.3s ease both;
+    }
+
+    .pill {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: rgba(255,255,255,0.85);
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 100px;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--teal);
+      color: var(--navy);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 12px 26px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+      animation: fadeUp 0.6s 0.4s ease both;
+    }
+    .hero-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(14,165,176,0.35); }
+
+    /* ── Layout ──────────────────────────────────────────────────── */
+    .wrapper { max-width: 1100px; margin: 0 auto; padding: 60px 2rem; }
+
+    /* ── Section headings ────────────────────────────────────────── */
+    .section-label {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      color: var(--navy);
+      margin-bottom: 40px;
+      line-height: 1.2;
+    }
+
+    /* ── About ───────────────────────────────────────────────────── */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    @media (max-width: 700px) { .about-grid { grid-template-columns: 1fr; } }
+
+    .about-text p {
+      color: #374151;
+      margin-bottom: 16px;
+      font-size: 1rem;
+    }
+
+    .about-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .stat-card {
+      background: var(--navy);
+      border-radius: var(--radius);
+      padding: 24px 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stat-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--blue), var(--teal));
+    }
+
+    .stat-num {
+      font-family: var(--serif);
+      font-size: 2rem;
+      color: var(--white);
+      display: block;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.55);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-top: 4px;
+    }
+
+    /* ── Blog grid ───────────────────────────────────────────────── */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 28px;
+    }
+
+    .blog-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s, box-shadow 0.25s;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .blog-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
+
+    .card-top {
+      height: 6px;
+    }
+    .card-top.blue  { background: linear-gradient(90deg, var(--blue), var(--sky)); }
+    .card-top.teal  { background: linear-gradient(90deg, var(--teal), #06B6D4); }
+    .card-top.gold  { background: linear-gradient(90deg, var(--gold), #F97316); }
+    .card-top.navy  { background: linear-gradient(90deg, var(--navy), var(--blue)); }
+    .card-top.green { background: linear-gradient(90deg, #10B981, #34D399); }
+
+    .card-body { padding: 24px; flex: 1; display: flex; flex-direction: column; }
+
+    .card-tag {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 100px;
+      margin-bottom: 14px;
+    }
+
+    .tag-ai    { background: #EFF6FF; color: var(--blue); }
+    .tag-data  { background: #F0FDFA; color: #0D9488; }
+    .tag-biz   { background: #FFFBEB; color: #D97706; }
+    .tag-career{ background: #F5F3FF; color: #7C3AED; }
+    .tag-tips  { background: #FFF1F2; color: #BE123C; }
+
+    .card-title {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      color: var(--navy);
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    .card-excerpt {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .card-footer {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .read-more {
+      color: var(--blue);
+      font-weight: 600;
+      font-size: 0.82rem;
+      display: flex; align-items: center; gap: 4px;
+      text-decoration: none;
+      transition: gap 0.2s;
+    }
+    .read-more:hover { gap: 8px; }
+
+    /* ── Featured post ───────────────────────────────────────────── */
+    .featured {
+      background: var(--navy);
+      border-radius: 16px;
+      padding: 48px;
+      margin-bottom: 48px;
+      position: relative;
+      overflow: hidden;
+      color: var(--white);
+    }
+
+    .featured::before {
+      content: '';
+      position: absolute; top: -60px; right: -60px;
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, rgba(14,165,176,0.3), transparent 70%);
+      pointer-events: none;
+    }
+
+    .featured-tag {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: 20px;
+    }
+
+    .featured h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.25;
+      margin-bottom: 16px;
+      max-width: 600px;
+    }
+
+    .featured p {
+      color: rgba(255,255,255,0.7);
+      font-size: 1rem;
+      max-width: 580px;
+      margin-bottom: 28px;
+      line-height: 1.7;
+    }
+
+    .featured-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--teal);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 11px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: transform 0.2s;
+    }
+    .featured-btn:hover { transform: translateY(-2px); }
+
+    /* ── Skills ──────────────────────────────────────────────────── */
+    .skills-section { background: var(--navy); padding: 72px 0; }
+
+    .skills-section .wrapper { padding-top: 0; padding-bottom: 0; }
+
+    .skills-section .section-label { color: rgba(14,165,176,0.9); }
+    .skills-section .section-title { color: var(--white); }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius);
+      padding: 22px;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .skill-card:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(14,165,176,0.4);
+    }
+
+    .skill-icon { font-size: 1.8rem; margin-bottom: 12px; display: block; }
+
+    .skill-card h4 {
+      font-family: var(--sans);
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .skill-tag {
+      background: rgba(255,255,255,0.08);
+      color: rgba(255,255,255,0.65);
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    /* ── Roles section ───────────────────────────────────────────── */
+    .roles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .role-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .role-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+
+    .role-emoji { font-size: 1.6rem; margin-bottom: 10px; display: block; }
+
+    .role-card h4 {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .role-card p { font-size: 0.88rem; color: var(--muted); line-height: 1.6; }
+
+    /* ── Contact ─────────────────────────────────────────────────── */
+    .contact-section {
+      background: linear-gradient(135deg, var(--navy) 0%, #0D2B4A 100%);
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .contact-section .section-title { color: var(--white); }
+
+    .contact-section p { color: rgba(255,255,255,0.65); margin-bottom: 36px; }
+
+    .contact-links {
+      display: flex; flex-wrap: wrap; gap: 16px;
+      justify-content: center;
+    }
+
+    .contact-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .contact-btn:hover { transform: translateY(-2px); }
+    .btn-teal { background: var(--teal); color: var(--navy); }
+    .btn-outline { background: transparent; border: 1px solid rgba(255,255,255,0.3); color: var(--white); }
+    .btn-outline:hover { border-color: var(--teal); color: var(--teal); }
+
+    /* ── Blog post modal ─────────────────────────────────────────── */
+    .modal-overlay {
+      display: none;
+      position: fixed; inset: 0; z-index: 999;
+      background: rgba(13,27,42,0.75);
+      backdrop-filter: blur(4px);
+      align-items: center; justify-content: center;
+      padding: 20px;
+    }
+    .modal-overlay.open { display: flex; }
+
+    .modal {
+      background: var(--white);
+      border-radius: 16px;
+      max-width: 760px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.3);
+      position: relative;
+    }
+
+    .modal-header {
+      background: var(--navy);
+      padding: 32px 36px 28px;
+      border-radius: 16px 16px 0 0;
+      position: sticky; top: 0; z-index: 10;
+    }
+
+    .modal-close {
+      position: absolute; top: 18px; right: 20px;
+      background: rgba(255,255,255,0.1);
+      border: none; border-radius: 50%;
+      width: 32px; height: 32px;
+      color: var(--white); font-size: 1.1rem;
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s;
+    }
+    .modal-close:hover { background: rgba(255,255,255,0.2); }
+
+    .modal-tag {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--teal);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .modal-title {
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      color: var(--white);
+      line-height: 1.25;
+    }
+
+    .modal-body {
+      padding: 36px;
+    }
+
+    .modal-body p {
+      color: #374151;
+      line-height: 1.8;
+      margin-bottom: 18px;
+      font-size: 0.97rem;
+    }
+
+    .modal-body h3 {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin: 28px 0 10px;
+    }
+
+    .modal-body ul {
+      padding-left: 20px;
+      margin-bottom: 18px;
+    }
+
+    .modal-body ul li {
+      color: #374151;
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .modal-body strong { color: var(--navy); }
+
+    .modal-body .highlight {
+      background: #F0F9FF;
+      border-left: 4px solid var(--teal);
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 20px 0;
+      font-size: 0.95rem;
+      color: #0369A1;
+    }
+
+    /* ── Footer ──────────────────────────────────────────────────── */
+    footer {
+      background: var(--navy);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 28px 2rem;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 0.83rem;
+      color: rgba(255,255,255,0.35);
+    }
+
+    footer a { color: var(--teal); text-decoration: none; }
+
+    /* ── Animations ──────────────────────────────────────────────── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-in { animation: fadeUp 0.6s ease both; }
+
+    /* ── Responsive ──────────────────────────────────────────────── */
+    @media (max-width: 600px) {
+      .nav-links { display: none; }
+      .featured { padding: 28px; }
+      .modal-body { padding: 22px; }
+      .modal-header { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════════════════════════════ -->
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-brand" href="#">Harshith <span>Pabbathi</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#roles">Open To</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HERO
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">📍 London, UK — Open to Opportunities</span>
+      <h1>Data Scientist, <em>AI Engineer</em><br/>&amp; Analyst</h1>
+      <p class="hero-sub">MSc Big Data &amp; Data Science · Northumbria University · NLP · Machine Learning · Power BI · AWS</p>
+      <div class="hero-pills">
+        <span class="pill">🤖 BERT &amp; RoBERTa</span>
+        <span class="pill">📊 Power BI</span>
+        <span class="pill">🐍 Python</span>
+        <span class="pill">☁️ AWS Cloud</span>
+        <span class="pill">🔍 NLP</span>
+        <span class="pill">📈 Data Science</span>
+        <span class="pill">⚙️ Machine Learning</span>
+      </div>
+      <a class="hero-cta" href="#contact">Get In Touch →</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       ABOUT
+  ════════════════════════════════════════════════════════════════ -->
+  <section id="about">
+    <div class="wrapper">
+      <p class="section-label">Who I Am</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title" style="margin-bottom: 20px;">Hi, I'm Harshith — and I've never been someone who likes staying in one lane.</h2>
+          <p>I'm a London-based professional working at the intersection of <strong>Data Science, Artificial Intelligence, Machine Learning</strong> and analytical problem-solving. I started in engineering, fell in love with data, and discovered that what I really enjoy is sitting in the space where technology meets real human problems — and making something useful out of it.</p>
+          <p>Right now I'm finishing my <strong>MSc in Big Data and Data Science at Northumbria University</strong>, where I've built sentiment analysis pipelines using BERT and RoBERTa, created automated data visualisation tools from natural language queries, and explored what AI can actually do when applied to real-world challenges.</p>
+          <p>I've interned at <strong>Amazon Web Services</strong>, built a full-stack leave management system, earned my AWS Cloud Practitioner certification, and completed data analytics training with IBM. Every experience has added a new layer to how I think — and how I solve problems.</p>
+          <p>If you're building something ambitious and need someone who bridges data, technology and business — <a href="#contact" style="color:var(--blue);">let's have a conversation.</a></p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-num">93%</span>
+            <span class="stat-label">NLP Model Accuracy</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">50k+</span>
+            <span class="stat-label">Records Processed</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">15%+</span>
+            <span class="stat-label">Sales Growth Driven</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">40%</span>
+            <span class="stat-label">Reporting Time Saved</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       BLOG
+  ════════════════════════════════════════════════════════════════ -->
+  <section id="blog" style="background: #F3F4F6; padding: 72px 0;">
+    <div class="wrapper" style="padding-top:0; padding-bottom:0;">
+      <p class="section-label">Latest Posts</p>
+      <h2 class="section-title">Insights on Data, AI &amp; Careers</h2>
+
+      <!-- Featured post -->
+      <div class="featured" onclick="openModal('post1')" role="button" tabindex="0">
+        <span class="featured-tag">⭐ Featured Post</span>
+        <h2>From Engineering to Data Science &amp; AI — My Journey So Far</h2>
+        <p>I didn't plan to end up where I am today. When I started my engineering degree in AI and Machine Learning, I thought my future was purely technical. But somewhere along the way, I discovered something that changed everything...</p>
+        <a class="featured-btn" href="#" onclick="event.preventDefault(); openModal('post1')">Read Full Story →</a>
+      </div>
+
+      <!-- Blog grid -->
+      <div class="blog-grid">
+
+        <div class="blog-card" onclick="openModal('post2')">
+          <div class="card-top blue"></div>
+          <div class="card-body">
+            <span class="card-tag tag-ai">🤖 AI &amp; NLP</span>
+            <h3 class="card-title">I Built a Sentiment Analysis Model That Hit 93% Accuracy — Here's What I Learned</h3>
+            <p class="card-excerpt">BERT, RoBERTa, DistilBERT — transformer models, 50,000+ records, and the three biggest lessons from building a real NLP pipeline at MSc level.</p>
+          </div>
+          <div class="card-footer">
+            <span>6 min read</span>
+            <a class="read-more" href="#" onclick="event.preventDefault(); openModal('post2')">Read more →</a>
+          </div>
+        </div>
+
+        <div class="blog-card" onclick="openModal('post3')">
+          <div class="card-top teal"></div>
+          <div class="card-body">
+            <span class="card-tag tag-data">📊 Data Analytics</span>
+            <h3 class="card-title">5 Power BI Tips That Made My Dashboards 10x More Useful</h3>
+            <p class="card-excerpt">Power BI is easy to start but hard to do well. Here are five things that genuinely improved my dashboards — from someone who uses it for real business decisions.</p>
+          </div>
+          <div class="card-footer">
+            <span>4 min read</span>
+            <a class="read-more" href="#" onclick="event.preventDefault(); openModal('post3')">Read more →</a>
+          </div>
+        </div>
+
+        <div class="blog-card" onclick="openModal('post4')">
+          <div class="card-top gold"></div>
+          <div class="card-body">
+            <span class="card-tag tag-career">🇬🇧 UK Career Advice</span>
+            <h3 class="card-title">Breaking Into Data Science in the UK — What Nobody Tells You</h3>
+            <p class="card-excerpt">Knowing the skills and landing the job are two very different things. Here's what I wish someone had told me before I started applying for data roles in the UK.</p>
+          </div>
+          <div class="card-footer">
+            <span>5 min read</span>
+            <a class="read-more" href="#" onclick="event.preventDefault(); openModal('post4')">Read more →</a>
+          </div>
+        </div>
+
+        <div class="blog-card" onclick="openModal('post5')">
+          <div class="card-top navy"></div>
+          <div class="card-body">
+            <span class="card-tag tag-biz">💼 Business Analysis</span>
+            <h3 class="card-title">What Does a Business Analyst Actually Do? An Honest Explanation</h3>
+            <p class="card-excerpt">Ask five people what a Business Analyst does and you'll get five different answers. Here's mine — with a real example that drove a 15%+ sales increase.</p>
+          </div>
+          <div class="card-footer">
+            <span>5 min read</span>
+            <a class="read-more" href="#" onclick="event.preventDefault(); openModal('post5')">Read more →</a>
+          </div>
+        </div>
+
+        <div class="blog-card" onclick="openModal('post6')">
+          <div class="card-top green"></div>
+          <div class="card-body">
+            <span class="card-tag tag-tips">🧰 Tools &amp; Tips</span>
+            <h3 class="card-title">Chat2VIS: Turning Natural Language Into Data Visualisations</h3>
+            <p class="card-excerpt">How I built a pipeline that converts plain English questions into charts — processing 50,000+ records and reducing manual reporting effort by 40%.</p>
+          </div>
+          <div class="card-footer">
+            <span>5 min read</span>
+            <a class="read-more" href="#" onclick="event.preventDefault(); openModal('post6')">Read more →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SKILLS
+  ════════════════════════════════════════════════════════════════ -->
+  <section id="skills" class="skills-section">
+    <div class="wrapper">
+      <p class="section-label">What I Work With</p>
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span class="skill-icon">🧠</span>
+          <h4>AI &amp; Machine Learning</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">BERT</span><span class="skill-tag">RoBERTa</span>
+            <span class="skill-tag">DistilBERT</span><span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">Scikit-Learn</span><span class="skill-tag">Deep Learning</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">💬</span>
+          <h4>NLP &amp; Text Analytics</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Hugging Face</span><span class="skill-tag">Sentiment Analysis</span>
+            <span class="skill-tag">NER</span><span class="skill-tag">Transfer Learning</span>
+            <span class="skill-tag">Transformers</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">🐍</span>
+          <h4>Programming &amp; Data</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span><span class="skill-tag">SQL</span>
+            <span class="skill-tag">R</span><span class="skill-tag">Pandas</span>
+            <span class="skill-tag">NumPy</span><span class="skill-tag">Matplotlib</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">📊</span>
+          <h4>Data Visualisation</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Power BI</span><span class="skill-tag">Seaborn</span>
+            <span class="skill-tag">Matplotlib</span><span class="skill-tag">Dashboard Design</span>
+            <span class="skill-tag">KPI Reporting</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">☁️</span>
+          <h4>Cloud &amp; DevOps</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">AWS</span><span class="skill-tag">EC2</span>
+            <span class="skill-tag">S3</span><span class="skill-tag">Azure</span>
+            <span class="skill-tag">CI/CD</span><span class="skill-tag">Git</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">🔧</span>
+          <h4>Tools &amp; Platforms</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Jupyter</span><span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Google Colab</span><span class="skill-tag">MySQL</span>
+            <span class="skill-tag">GitHub</span><span class="skill-tag">HTML/CSS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       OPEN TO ROLES
+  ════════════════════════════════════════════════════════════════ -->
+  <section id="roles">
+    <div class="wrapper">
+      <p class="section-label">Career</p>
+      <h2 class="section-title">Roles I'm Open To</h2>
+      <div class="roles-grid">
+        <div class="role-card">
+          <span class="role-emoji">🔬</span>
+          <h4>Data Scientist</h4>
+          <p>End-to-end ML pipelines, model development, NLP, statistical analysis and insight generation at scale.</p>
+        </div>
+        <div class="role-card">
+          <span class="role-emoji">🤖</span>
+          <h4>NLP / AI Engineer</h4>
+          <p>Transformer models, BERT fine-tuning, text classification, information extraction and LLM applications.</p>
+        </div>
+        <div class="role-card">
+          <span class="role-emoji">📈</span>
+          <h4>Data Analyst</h4>
+          <p>Power BI dashboards, SQL queries, KPI tracking, performance reporting and data-driven recommendations.</p>
+        </div>
+        <div class="role-card">
+          <span class="role-emoji">☁️</span>
+          <h4>Cloud Data Engineer</h4>
+          <p>AWS data pipelines, cloud infrastructure, CI/CD, data engineering foundations and technical delivery.</p>
+        </div>
+        <div class="role-card">
+          <span class="role-emoji">🎓</span>
+          <h4>Graduate Data Programme</h4>
+          <p>Rotational graduate schemes at banks, consultancies and tech firms — HSBC, Deloitte, PwC, KPMG, NHS.</p>
+        </div>
+        <div class="role-card">
+          <span class="role-emoji">💡</span>
+          <h4>AI Product Analyst</h4>
+          <p>Combining NLP expertise with analytical thinking to shape data products and AI-driven feature delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       CONTACT
+  ════════════════════════════════════════════════════════════════ -->
+  <section id="contact" class="contact-section">
+    <div class="wrapper" style="padding-top:0; padding-bottom:0;">
+      <p class="section-label" style="color:rgba(14,165,176,0.9);">Let's Connect</p>
+      <h2 class="section-title">Open to Opportunities Across the UK</h2>
+      <p>Based in London. Available immediately for Data Scientist, Data Analyst, NLP Engineer and AI roles.<br/>Graduate Route Visa — eligible to work without sponsorship.</p>
+      <div class="contact-links">
+        <a class="contact-btn btn-teal" href="mailto:harshithhuk@gmail.com">📩 harshithhuk@gmail.com</a>
+        <a class="contact-btn btn-outline" href="https://www.linkedin.com/in/harshith-pabbathi" target="_blank">💼 LinkedIn Profile</a>
+        <a class="contact-btn btn-outline" href="tel:+447887179183">📞 +44 7887 179183</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════════════ -->
+  <footer>
+    <p>© 2025 Harshith Pabbathi · London, UK · <a href="mailto:harshithhuk@gmail.com">harshithhuk@gmail.com</a> · <a href="https://www.linkedin.com/in/harshith-pabbathi" target="_blank">LinkedIn</a></p>
+    <p style="margin-top:6px;">Data Scientist · AI Engineer · NLP · Machine Learning · Power BI · AWS · Northumbria University</p>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       BLOG POST MODALS
+  ════════════════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+    <div class="modal" id="modalBox">
+      <div class="modal-header">
+        <button class="modal-close" onclick="closeModalDirect()">✕</button>
+        <span class="modal-tag" id="modalTag"></span>
+        <h2 class="modal-title" id="modalTitle"></h2>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       JAVASCRIPT
+  ════════════════════════════════════════════════════════════════ -->
+  <script>
+    const posts = {
+      post1: {
+        tag: "✍️ My Story",
+        title: "From Engineering to Data Science &amp; AI — My Journey So Far",
+        body: `
+          <p>I didn't plan to end up where I am today. When I started my engineering degree in AI and Machine Learning, I thought my future was purely technical — writing code, building models, solving algorithmic problems.</p>
+          <p>But somewhere along the way, I discovered something that changed everything: <strong>the most powerful models in the world are useless if nobody in the business understands what they're saying.</strong></p>
+          <p>That realisation pushed me in a new direction. I wanted to be the person who could sit in both worlds — technical enough to understand the data, and human enough to translate it into something a leadership team could actually act on.</p>
+          <h3>Where I Am Now</h3>
+          <p>I'm based in London, completing my <strong>MSc in Big Data and Data Science at Northumbria University</strong>. I've interned at <strong>Amazon Web Services</strong>, built NLP pipelines achieving 93% accuracy, created automated data visualisation tools, and led process improvements that contributed to a 15%+ year-on-year sales increase in a real commercial environment.</p>
+          <p>None of that happened in a straight line. And in this blog, I'll be sharing everything I learn along the way — the wins, the mistakes, the tools, the frameworks, and the honest realities of building a career at the intersection of data, AI and business.</p>
+          <div class="highlight">💡 My key insight: The best data scientists aren't just technically brilliant — they're the ones who can explain their work to someone who's never seen a confusion matrix in their life.</div>
+          <h3>What to Expect From This Blog</h3>
+          <ul>
+            <li><strong>Technical deep dives</strong> — NLP, machine learning, Python, Power BI</li>
+            <li><strong>Career advice</strong> — breaking into data roles in the UK as an international graduate</li>
+            <li><strong>Real project walkthroughs</strong> — what I built, what broke, and what I'd do differently</li>
+            <li><strong>Honest reflections</strong> — on learning, failing, and growing in tech</li>
+          </ul>
+          <p>Welcome along for the ride.</p>
+        `
+      },
+      post2: {
+        tag: "🤖 AI &amp; NLP",
+        title: "I Built a Sentiment Analysis Model That Hit 93% Accuracy — Here's What I Learned",
+        body: `
+          <p>For my MSc dissertation, I set out to answer a question that sits right at the heart of modern AI: <em>Can a machine understand how people feel about something, just from what they write?</em></p>
+          <p>The answer is yes — with the right model, the right data, and a lot of patience.</p>
+          <h3>What Is Sentiment Analysis?</h3>
+          <p>Sentiment analysis is a branch of Natural Language Processing (NLP) that classifies text as positive, negative or neutral. Businesses use it to analyse customer reviews, social media posts, support tickets and survey responses — at a scale no human team could manage manually.</p>
+          <h3>What I Built</h3>
+          <p>I designed and implemented an end-to-end NLP pipeline using three transformer-based models:</p>
+          <ul>
+            <li><strong>BERT</strong> — Bidirectional Encoder Representations from Transformers</li>
+            <li><strong>RoBERTa</strong> — A robustly optimised version of BERT</li>
+            <li><strong>DistilBERT</strong> — A lighter, faster version that retains most of BERT's performance</li>
+          </ul>
+          <p>I trained and evaluated these on a dataset of 50,000+ social media records (Twitter/Reddit), comparing them against traditional ML baselines including Logistic Regression, SVM and TF-IDF vectorisation.</p>
+          <div class="highlight">🏆 Best model (RoBERTa): <strong>93% classification accuracy</strong> — outperforming traditional ML baselines by 15%+</div>
+          <h3>The Three Biggest Things I Learned</h3>
+          <ul>
+            <li><strong>Data quality matters more than model choice.</strong> I spent 40% of my project time on cleaning and preprocessing. A brilliant model on messy data will always lose to a simpler model on clean data.</li>
+            <li><strong>Transformer models are powerful but expensive.</strong> For production on a budget, DistilBERT is often the smarter choice — 97% of the performance at 40% of the compute cost.</li>
+            <li><strong>Accuracy alone is misleading.</strong> Especially with imbalanced classes. Precision, recall and F1 score together tell a much more honest story.</li>
+          </ul>
+          <p>If you're interested in NLP, sentiment analysis or transformer models, drop a comment — I'm happy to go deeper on the technical implementation.</p>
+        `
+      },
+      post3: {
+        tag: "📊 Data Analytics",
+        title: "5 Power BI Tips That Made My Dashboards 10x More Useful",
+        body: `
+          <p>Power BI is one of those tools that's easy to start but takes real effort to do well. Here are five things that genuinely improved my dashboards — from someone who uses it regularly for real business decisions.</p>
+          <h3>1. Design for the Question, Not the Data</h3>
+          <p>Before you open Power BI, write down the <strong>one question</strong> your stakeholder needs answered. Every visual should serve that question. If it doesn't, cut it. A dashboard trying to answer ten questions at once answers none of them well.</p>
+          <h3>2. Use Bookmarks to Create Interactive Stories</h3>
+          <p>Power BI bookmarks let you save different views of a report. Chain them together and you can walk a stakeholder through a data narrative — like a presentation, but live and interactive. This is one of the most underused features in Power BI.</p>
+          <h3>3. Conditional Formatting Is Your Best Friend</h3>
+          <p>Colour-coding KPIs (green/amber/red) based on thresholds means a stakeholder can see what needs attention in three seconds — without reading a single number. Set it up once and it updates automatically every refresh.</p>
+          <h3>4. Keep Your Colour Palette to Three Colours Maximum</h3>
+          <p>The most common mistake I see: too many colours. Pick one accent colour, one neutral, and one alert colour. Your dashboard will look instantly more professional and be far easier to read at a glance.</p>
+          <div class="highlight">💡 Pro tip: Use your organisation's brand colours if they have them — it makes dashboards feel official and increases stakeholder trust.</div>
+          <h3>5. Always Add a "Last Updated" Label</h3>
+          <p>Nothing undermines trust in a dashboard faster than a stakeholder not knowing if the data is current. Add a simple card visual showing the last refresh date — it takes two minutes and builds significant credibility with leadership.</p>
+          <p>What's your go-to Power BI tip? I'd love to hear it in the comments.</p>
+        `
+      },
+      post4: {
+        tag: "🇬🇧 UK Career Advice",
+        title: "Breaking Into Data Science in the UK — What Nobody Tells You",
+        body: `
+          <p>When I moved to the UK to study and build my career, I quickly realised that knowing the skills and landing the job are two very different challenges. Here's what I wish someone had told me earlier.</p>
+          <h3>1. Your Job Title Matters Less Than Your Story</h3>
+          <p>UK recruiters don't just read CVs — they look for a narrative. Why did you make each move? What did you learn? How does it connect to where you want to go? Spend as much time thinking about how you tell your story as you do on your technical skills.</p>
+          <h3>2. ATS Systems Filter Most CVs Before a Human Sees Them</h3>
+          <p>Applicant Tracking Systems scan your CV for keywords before a recruiter ever reads it. Mirror the exact language from the job description — if they say "requirements elicitation" or "NLP pipeline", use those exact words. Tools like <strong>Jobscan.co</strong> will show your match score before you apply.</p>
+          <div class="highlight">📌 Target: aim for 75%+ keyword match on every application. Tailor 4–5 lines in your profile and skills section for each role.</div>
+          <h3>3. LinkedIn Is Not Optional</h3>
+          <p>In the UK job market, LinkedIn is where a significant portion of hiring happens — especially in data and AI. Keep it updated, post occasionally about what you're learning, and engage with content in your field. Recruiters actively search candidates on there every day.</p>
+          <h3>4. Right to Work Is the First Thing UK Employers Check</h3>
+          <p>If you're on a visa, state your right to work clearly at the top of your CV and LinkedIn profile. It removes doubt immediately and stops your application being filtered out before it's read. I use: <em>"Graduate Route Visa — eligible to work in the UK without sponsorship."</em></p>
+          <h3>5. Certifications Signal Commitment</h3>
+          <p>In the UK data market, AWS, Google, Microsoft Azure and IBM certifications are taken seriously. They show you've invested in your own development — which matters especially when you're early in your career. The BCS Foundation Certificate is also highly valued for analytical roles.</p>
+          <p>What's your biggest challenge breaking into the UK data job market? Let me know in the comments.</p>
+        `
+      },
+      post5: {
+        tag: "💼 Business Analysis",
+        title: "What Does a Business Analyst Actually Do? An Honest Explanation",
+        body: `
+          <p>Ask five different people what a Business Analyst does and you'll get five different answers. Here's mine — from someone who applies it every day.</p>
+          <p><strong>The short version:</strong> A Business Analyst is the person who figures out what a business actually needs before anyone builds, buys or changes anything.</p>
+          <h3>The Longer Version</h3>
+          <p>Most organisations know something isn't working. Sales are dropping. Customers are complaining. A process is taking twice as long as it should. But they often don't know <em>why</em> — and they definitely don't know what to do about it. That's where a BA comes in.</p>
+          <h3>What I Actually Do Day-to-Day</h3>
+          <ul>
+            <li><strong>Requirements elicitation</strong> — talk to stakeholders, run workshops, ask the right questions to understand what the business truly needs (often different from what they initially ask for)</li>
+            <li><strong>Process mapping</strong> — document how things currently work (As-Is) and design how they should work (To-Be)</li>
+            <li><strong>Data analysis</strong> — use Power BI, SQL and Python to find insights hiding in plain sight</li>
+            <li><strong>Communication</strong> — translate complex findings into plain language for stakeholders, and business needs into clear requirements for technical teams</li>
+            <li><strong>Agile delivery</strong> — write user stories and acceptance criteria, manage backlogs, support sprint delivery</li>
+          </ul>
+          <h3>A Real Example</h3>
+          <p>At Greggs, I noticed promotional scan rates on the app were significantly lower during certain shifts. Instead of guessing, I mapped the current briefing process, identified where communication was breaking down, defined new requirements, implemented the change, and tracked results.</p>
+          <div class="highlight">📈 Outcome: A sustained <strong>15%+ year-on-year sales increase</strong> from a single, structured process improvement.</div>
+          <p>That's business analysis in practice — not glamorous, but genuinely impactful.</p>
+        `
+      },
+      post6: {
+        tag: "🧰 Projects",
+        title: "Chat2VIS: Turning Natural Language Into Data Visualisations",
+        body: `
+          <p>One of the most common frustrations I've seen in data teams is the gap between people who have data questions and people who can build the visualisations to answer them. What if you could just ask a question in plain English and get a chart back?</p>
+          <p>That's exactly what Chat2VIS does — and it's one of the projects I'm most proud of building.</p>
+          <h3>What Is Chat2VIS?</h3>
+          <p>Chat2VIS is a natural language to data visualisation pipeline. A user types a plain English question — like "show me sales by region over the last 6 months" — and the system generates the appropriate chart automatically, without the user needing to know SQL, Python or Power BI.</p>
+          <h3>How I Built It</h3>
+          <p>The pipeline leverages large language models (GPT, Codex) to translate natural language inputs into executable data queries and visualisation code. The generated code is then run against the dataset and the output chart is returned to the user.</p>
+          <ul>
+            <li>Processed <strong>50,000+ text records</strong></li>
+            <li>Achieved <strong>85–90% accuracy</strong> on query interpretation</li>
+            <li>Reduced manual reporting effort by <strong>40%</strong></li>
+            <li>Improved reporting speed by <strong>25%</strong></li>
+          </ul>
+          <div class="highlight">💡 The key insight: most people know what question they want to ask. They just don't know how to ask it in a way a computer understands. NLP bridges that gap.</div>
+          <h3>What I'd Do Differently</h3>
+          <p>Ambiguous queries are the hardest problem. "Show me performance" — performance of what? Over what period? For which team? Building a clarification loop into the pipeline would significantly improve accuracy for complex, open-ended questions.</p>
+          <p>If you're working on similar problems — NLP, automated reporting or natural language interfaces for data — I'd love to connect and compare notes.</p>
+        `
+      }
+    };
+
+    function openModal(id) {
+      const post = posts[id];
+      if (!post) return;
+      document.getElementById('modalTag').textContent = post.tag;
+      document.getElementById('modalTitle').textContent = post.title;
+      document.getElementById('modalBody').innerHTML = post.body;
+      document.getElementById('modalOverlay').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(e) {
+      if (e.target === document.getElementById('modalOverlay')) closeModalDirect();
+    }
+
+    function closeModalDirect() {
+      document.getElementById('modalOverlay').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModalDirect(); });
+
+    // Scroll fade-in
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.style.opacity = 1; e.target.style.transform = 'translateY(0)'; } });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.blog-card, .role-card, .skill-card, .stat-card').forEach(el => {
+      el.style.opacity = 0;
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
